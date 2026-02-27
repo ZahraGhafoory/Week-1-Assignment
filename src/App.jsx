@@ -9,7 +9,7 @@ function App() {
         <Badge label="Full Name" value="Zahra Ghafoory"></Badge>
         <Badge label="Week" value="1"></Badge>
         <Badge label="Topic" value="Props"></Badge>
-        <Badge label="Else" value="Reusing the components"></Badge>
+        <Badge label="Else" value="Reusing The Components"></Badge>
     </>
   )
 }
